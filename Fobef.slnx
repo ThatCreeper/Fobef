@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Fobef/Fobef.vcxproj" Id="6dbf91db-d3b3-4103-9724-f9b14d341f81" />
+</Solution>
